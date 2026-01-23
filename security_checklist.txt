@@ -1,0 +1,19 @@
+os security checklist 
+1. User Management: 
+= created a standard user and only used sudo for administrative tasks.
+= command used: "whoami" and "sudo -v".
+
+2. File Permission:
+= used chmod to limit who can read and write to sensitive files. Basically viewed existing permissions and modified a file to be private.
+= command used: "ls -l" to view  and "chmod 750 fav.txt" to restrict access to only the owner.
+
+3. Firewall Configuration:
+= enabled the uncomplicated firewall(UFW) and set default deny rule. Basically set it to block all incoming traffic by default.
+= firewall acts as a digital "bouncer" at the door, only letting in traffic that you have specifically invited.
+= command used: " sudo ufw enable" and " sudo ufw default deny incoming".
+
+4.Service hardening:
+= identified and listen running services with "systemctl" and disabled ones that aren't used (like bluetooth or printing).
+= every running service is a potential "open window". if you aren"t using it, closing it makes the system harder to hack. 
+= command used : "systemctl list-units --type=service" and "sudo systemctl disable service_name". service name is basically bluetooth etc.
+
